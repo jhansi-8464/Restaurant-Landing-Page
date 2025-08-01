@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Hunt - Fine Dining</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="container">
+        <div class="logo">The Hunt</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reservation">Reservation</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+        <div class="burger">
+          <div class="line1"></div>
+          <div class="line2"></div>
+          <div class="line3"></div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h1>Savor the Art of Indian Fine Dining</h1>
+          <p>Experience authentic flavors with a modern twist.</p>
+          <a href="#menu" class="btn">View Our Menu</a>
+        </div>
+      </section>
+
+      <!-- Special Dishes -->
+      <section id="special-dishes" class="special-dishes section-padding">
+        <div class="container">
+          <h2>Our Special Dishes</h2>
+          <div class="dishes-container">
+            <div class="dish">
+              <h3>Dal Makhani</h3>
+              <p>Slow-cooked black lentils and kidney beans with cream and butter.</p>
+            </div>
+            <div class="dish">
+              <h3>Tandoori Chicken</h3>
+              <p>Char-grilled chicken marinated in yogurt and Indian spices.</p>
+            </div>
+            <div class="dish">
+              <h3>Rogan Josh</h3>
+              <p>Kashmiri-style lamb curry simmered with aromatic spices.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-us section-padding bg-light">
+        <div class="container">
+          <h2>About The Hunt</h2>
+          <div class="about-content">
+            <div class="about-text">
+              <p>
+                The Hunt is a premium destination for authentic Indian fine dining.
+                Established in 2005, we have been serving the rich and diverse flavors
+                of India with modern presentation and world-class service.
+              </p>
+              <p>
+                Our chefs handpick fresh, locally sourced ingredients to craft dishes
+                that blend tradition and innovation, making every visit a delightful
+                culinary experience.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section id="menu" class="menu section-padding">
+        <div class="container">
+          <h2>Our Menu</h2>
+          <div class="menu-filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="vegetarian">Vegetarian</button>
+            <button class="filter-btn" data-category="non-vegetarian">Non-Vegetarian</button>
+            <button class="filter-btn" data-category="special">Special Items</button>
+          </div>
+          <div class="menu-items-container">
+            <div class="menu-item" data-category="non-vegetarian">
+              <h3>Butter Chicken</h3>
+              <p>Classic North Indian dish with creamy tomato gravy and tender chicken.</p>
+              <span class="price">₹450</span>
+            </div>
+            <div class="menu-item" data-category="vegetarian">
+              <h3>Paneer Butter Masala</h3>
+              <p>Cottage cheese cubes in a rich buttery tomato-based gravy.</p>
+              <span class="price">₹320</span>
+            </div>
+            <div class="menu-item" data-category="non-vegetarian">
+              <h3>Hyderabadi Biryani</h3>
+              <p>Fragrant basmati rice layered with marinated chicken and spices.</p>
+              <span class="price">₹480</span>
+            </div>
+            <div class="menu-item" data-category="special">
+              <h3>Chef's Special Thali</h3>
+              <p>A royal platter of curries, rice, bread, dessert, and accompaniments.</p>
+              <span class="price">₹600</span>
+            </div>
+            <div class="menu-item" data-category="vegetarian">
+              <h3>Masala Dosa</h3>
+              <p>South Indian delicacy – crispy dosa with spiced potato filling and chutneys.</p>
+              <span class="price">₹180</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery" class="gallery section-padding bg-light">
+        <div class="container">
+          <h2>Our Gallery</h2>
+           <div class="gallery-grid">
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80"
+                alt="Royal Ambience"
+              />
+              
+            </div>
+            <div class="gallery-item">
+              <img
+                src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=80"
+                alt="Butter Chicken Plating"
+              />
+            
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reservation -->
+      <section id="reservation" class="reservation section-padding">
+        <div class="container">
+          <h2>Make a Reservation</h2>
+          <form class="reservation-form">
+            <div class="form-group">
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone:</label>
+              <input type="tel" id="phone" name="phone" />
+            </div>
+            <div class="form-group">
+              <label for="guests">Number of Guests:</label>
+              <input type="number" id="guests" name="guests" min="1" max="10" value="1" required />
+            </div>
+            <div class="form-group">
+              <label for="date">Date:</label>
+              <input type="date" id="date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="time">Time:</label>
+              <input type="time" id="time" name="time" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Special Requests:</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn">Book Now</button>
+            <div id="reservation-message" class="reservation-message"></div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Location -->
+      <section id="location" class="location section-padding bg-light">
+        <div class="container">
+          <h2>Find Us</h2>
+          <div class="location-content">
+            <div class="map-container">
+              <iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3818.935828575193!2d80.64530681501766!3d16.23944078888981!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a7599566f4237%3A0x258e4b49f9984c38!2sTenali%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1721923406700!5m2!1sen!2sin" 
+  width="600" 
+  height="450" 
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+            </div>
+            <div class="address-info">
+              <h3>Our Address</h3>
+              <p><i class="fas fa-map-marker-alt"></i> 456 Culinary Lane, Gourmet City, GC 12345</p>
+              <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+              <p><i class="fas fa-envelope"></i> info@thehuntindia.com</p>
+              <h3>Hours of Operation</h3>
+              <p>Tuesday - Sunday: 12:00 PM - 11:00 PM</p>
+              <p>Monday: Closed</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog -->
+      <section id="blog" class="blog section-padding">
+        <div class="container">
+          <h2>Our Latest Blog Posts</h2>
+          <div class="blog-posts-container">
+            <article class="blog-post">
+              <h3>The Secrets of Perfect Biryani</h3>
+              <p class="post-meta">By Chef Aarav | July 20, 2025</p>
+              <p>Discover how to layer spices, rice, and meat for authentic Hyderabadi Biryani...</p>
+              <a href="#" class="read-more">Read More</a>
+            </article>
+            <article class="blog-post">
+              <h3>Pairing Indian Curries with Wine</h3>
+              <p class="post-meta">By The Hunt Team | July 15, 2025</p>
+              <p>Learn which wines complement the heat and richness of Indian curries...</p>
+              <a href="#" class="read-more">Read More</a>
+            </article>
+            <article class="blog-post">
+              <h3>Behind the Tandoor: Art of Grilling</h3>
+              <p class="post-meta">By Marketing Team | July 10, 2025</p>
+              <p>Get an insider's view of how Tandoori dishes are crafted...</p>
+              <a href="#" class="read-more">Read More</a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section about-footer">
+            <h3>The Hunt</h3>
+            <p>
+              Where every Indian meal is a celebration. Committed to taste, tradition, and
+              unforgettable dining.
+            </p>
+          </div>
+          <div class="footer-section contact-info">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 456 Culinary Lane, Gourmet City</p>
+            <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+            <p><i class="fas fa-envelope"></i> info@thehuntindia.com</p>
+          </div>
+          <div class="footer-section social-media">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+              <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 The Hunt India. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
